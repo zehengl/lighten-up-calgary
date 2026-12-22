@@ -1,7 +1,6 @@
 from datetime import datetime
 from urllib.parse import urljoin
 
-import pyap
 import usaddress
 from bs4 import BeautifulSoup
 from seleniumbase import Driver
